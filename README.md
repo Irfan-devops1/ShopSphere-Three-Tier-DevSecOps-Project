@@ -218,6 +218,8 @@ Following the public announcement of ShopSphere on LinkedIn on November 26, 2026
 
 **Source:** GitHub Repository Traffic Analytics.
 
+**Traffic Period:** November 26th–30th, 2026 (5 days), following the public ShopSphere announcement on LinkedIn on November 26, 2026.
+
 ### GitHub Traffic Analytics
 
 ![ShopSphere GitHub Traffic Analytics](screenshots/shopsphere-github-traffic.png)
