@@ -8,11 +8,11 @@ Recommended lab infrastructure:
 
 | Component | Suggested Configuration |
 |---|---|
-| Operating System | Ubuntu 24.04 LTS |
+| Operating System | Ubuntu 26.04 LTS |
 | CPU | 4 vCPU |
 | RAM | 8 GB or more for the combined lab |
 | Storage | 30 GB or more |
-| Cloud | AWS EC2 |
+| Cloud | AWS |
 | Source Code | GitHub |
 
 For a distributed setup, Jenkins/SonarQube and the Kubernetes application environment can run on separate EC2 instances.
@@ -63,10 +63,12 @@ docker compose version
 
 ## 5. Install Java
 
-Jenkins requires Java 17 or a supported newer version.
+Jenkins requires Java 21 or a supported newer version. This project uses OpenJDK 21.
 
 ```bash
-sudo apt install -y fontconfig openjdk-17-jdk
+sudo apt update
+sudo apt install -y fontconfig openjdk-21-jdk
+
 ```
 
 Verify:
@@ -81,11 +83,13 @@ Add the Jenkins repository:
 
 ```bash
 sudo wget -O /etc/apt/keyrings/jenkins-keyring.asc \
-https://pkg.jenkins.io/debian-stable/jenkins.io-2023.key
+  https://pkg.jenkins.io/debian-stable/jenkins.io-2026.key
 ```
 
 ```bash
-echo "deb [signed-by=/etc/apt/keyrings/jenkins-keyring.asc] https://pkg.jenkins.io/debian-stable binary/" | sudo tee /etc/apt/sources.list.d/jenkins.list > /dev/null
+echo "deb [signed-by=/etc/apt/keyrings/jenkins-keyring.asc]" \
+  https://pkg.jenkins.io/debian-stable binary/ | sudo tee \
+  /etc/apt/sources.list.d/jenkins.list > /dev/null
 ```
 
 Install and start Jenkins:
@@ -266,13 +270,13 @@ kubectl get pods -n argocd
 Expose Argo CD locally using port forwarding:
 
 ```bash
-kubectl port-forward svc/argocd-server -n argocd 8080:443
+kubectl port-forward svc/argocd-server -n argocd 8443:443
 ```
 
 Open:
 
 ```text
-https://localhost:8080
+https://localhost:8443
 ```
 
 Retrieve the initial administrator password:
