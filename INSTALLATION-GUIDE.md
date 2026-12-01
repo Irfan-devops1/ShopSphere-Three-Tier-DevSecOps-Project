@@ -79,12 +79,13 @@ java -version
 
 ## 6. Install Jenkins
 
-Add the Jenkins repository:
+Add the Jenkins LTS repository signing key:
 
 ```bash
 sudo wget -O /etc/apt/keyrings/jenkins-keyring.asc \
   https://pkg.jenkins.io/debian-stable/jenkins.io-2026.key
 ```
+Add the Jenkins LTS repository:
 
 ```bash
 echo "deb [signed-by=/etc/apt/keyrings/jenkins-keyring.asc]" \
