@@ -203,6 +203,26 @@ For complete installation and configuration instructions covering Docker, Jenkin
 - Monitoring and visualization using Prometheus and Grafana.
 - Multi-service application deployment using Docker Compose and Kubernetes.
 
+## 📊 GitHub Repository Engagement
+
+Following the public announcement of ShopSphere on LinkedIn on November 26, 2026, the repository recorded measurable GitHub activity.
+
+| Metric | Result |
+|---|---:|
+| Total Clones | 335 |
+| Unique Cloners | 151 |
+| Total Views | 329 |
+| Unique Visitors | 5 |
+
+**Reporting Period:** GitHub's 14-day reporting window, as of December 1, 2026.
+
+**Source:** GitHub Repository Traffic Analytics.
+
+### GitHub Traffic Analytics
+
+![ShopSphere GitHub Traffic Analytics](screenshots/shopsphere-github-traffic.png)
+
+
 ## Author
 
 **Irfan Ahmad**
@@ -215,5 +235,6 @@ For complete installation and configuration instructions covering Docker, Jenkin
 [https://github.com/Irfan-devops1/ShopSphere-Three-Tier-DevSecOps-Project.git](https://github.com/Irfan-devops1/ShopSphere-Three-Tier-DevSecOps-Project.git)
 
 ---
+
 
 *Built to demonstrate practical DevOps and DevSecOps engineering skills through automation, containerization, Kubernetes, GitOps, security scanning, and monitoring.*
