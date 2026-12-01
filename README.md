@@ -214,7 +214,6 @@ Following the public announcement of ShopSphere on LinkedIn on November 26, 2026
 | Total Views | 329 |
 | Unique Visitors | 5 |
 
-**Reporting Period:** GitHub's 14-day reporting window, as of December 1, 2026.
 
 **Source:** GitHub Repository Traffic Analytics.
 
