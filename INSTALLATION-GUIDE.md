@@ -338,6 +338,17 @@ Open:
 ```text
 http://localhost:3000
 ```
+## Access through EC2 public IP
+If you want to open Grafana directly from your laptop using the EC2 public IP, use:
+
+```bash
+kubectl port-forward svc/monitoring-grafana -n monitoring 3000:80 --address 0.0.0.0
+```
+Open:
+
+```text
+http://YOUR-EC2-PUBLIC-IP:3000
+```
 
 Get the Grafana admin password:
 
@@ -357,6 +368,20 @@ Open:
 
 ```text
 http://localhost:9090
+```
+
+## Access through EC2 public IP
+
+If you want to open Prometheus directly from your laptop using the EC2 public IP, use:
+
+```bash
+kubectl port-forward svc/monitoring-kube-prometheus-prometheus \
+-n monitoring 9090:9090 --address 0.0.0.0
+```
+Open:
+
+```text
+http://YOUR-EC2-PUBLIC-IP:9090
 ```
 
 ## 14. Clone the ShopSphere Repository
