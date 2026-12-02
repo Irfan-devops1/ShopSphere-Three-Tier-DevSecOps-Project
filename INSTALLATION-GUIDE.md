@@ -279,6 +279,17 @@ Open:
 ```text
 https://localhost:8443
 ```
+Access through EC2 public IP
+If you want to open Argo CD directly from your laptop using the EC2 public IP, use:
+
+```text
+kubectl port-forward svc/argocd-server -n argocd 8443:443 --address 0.0.0.0
+```
+Open:
+
+```text
+https://YOUR-EC2-PUBLIC-IP:8443
+```
 
 Retrieve the initial administrator password:
 
