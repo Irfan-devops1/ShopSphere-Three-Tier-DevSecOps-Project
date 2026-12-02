@@ -1,10 +1,10 @@
 namespace: shopsphere
 
 images:
-  frontend: irfanahmadbhat/shopsphere-frontend:manual-build-6
-  catalog: irfanahmadbhat/shopsphere-catalog:manual-build-6
-  order: irfanahmadbhat/shopsphere-order:manual-build-6
-  payment: irfanahmadbhat/shopsphere-payment:manual-build-6
+  frontend: irfanahmadbhat/shopsphere-frontend:build-7
+  catalog: irfanahmadbhat/shopsphere-catalog:build-7
+  order: irfanahmadbhat/shopsphere-order:build-7
+  payment: irfanahmadbhat/shopsphere-payment:build-7
   postgres: postgres:16-alpine
 
 replicaCount: 1
