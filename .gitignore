@@ -25,13 +25,6 @@ dist/
 *.key
 *credentials*
 
-# Terraform
-.terraform/
-*.tfstate
-*.tfstate.*
-*.tfvars
-!*.tfvars.example
-
 # OS files
 .DS_Store
 Thumbs.db
